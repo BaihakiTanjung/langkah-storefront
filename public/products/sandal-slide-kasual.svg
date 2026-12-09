@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Ilustrasi produk: Sandal Slide Kasual">
+<defs>
+<linearGradient id="bgsandal-slide-kasual" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f4f4"/></linearGradient>
+<radialGradient id="glsandal-slide-kasual" cx="0.5" cy="0.42" r="0.62"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<filter id="shsandal-slide-kasual" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="1200" height="900" fill="url(#bgsandal-slide-kasual)"/>
+<ellipse cx="600" cy="360" rx="440" ry="250" fill="url(#glsandal-slide-kasual)"/>
+<ellipse cx="610" cy="746" rx="330" ry="20" fill="#111111" opacity="0.15" filter="url(#shsandal-slide-kasual)"/>
+<line x1="150" y1="736" x2="1050" y2="736" stroke="#e8e8e8" stroke-width="2"/><rect x="190" y="660" width="820" height="44" rx="20" fill="#141414"/><path d="M196 660 C196 640 214 630 240 630 L960 630 C986 630 1004 640 1004 660 Z" fill="#2a2a2a"/><path d="M330 612 C420 550 700 550 790 612 L762 642 C690 590 430 590 358 642 Z" fill="#7a5533"/><path d="M330 568 C420 506 700 506 790 568 L762 598 C690 546 430 546 358 598 Z" fill="#7a5533"/></svg>

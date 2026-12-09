@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Langkah - sepatu dan sandal kulit">
+  <defs>
+    <linearGradient id="ogbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#f7f7f7"/>
+      <stop offset="1" stop-color="#f5f5f5"/>
+    </linearGradient>
+    <linearGradient id="ogshoe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d32f2f"/>
+      <stop offset="1" stop-color="#b71c1c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogbg)"/>
+  <circle cx="980" cy="150" r="240" fill="#ef6e6e" opacity="0.12"/>
+  <circle cx="1080" cy="520" r="150" fill="#ef6e6e" opacity="0.10"/>
+  <g transform="translate(880 250) rotate(-8)">
+    <path d="M-160 260 C-190 300 -160 340 -100 340 L210 340 C260 340 288 316 276 280 L262 250 L-140 250 Z" fill="#111111" opacity="0.9"/>
+    <path d="M-140 252 L-132 140 C-128 106 -100 84 -60 84 L20 84 C68 84 96 110 108 140 L122 186 C182 160 256 150 316 166 L404 196 C440 208 466 228 470 250 Z" fill="url(#ogshoe)"/>
+    <path d="M-134 160 C-130 126 -102 94 -60 94 L20 94 C62 94 88 118 98 148" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity="0.9"/>
+    <path d="M-150 252 L470 252" stroke="#ffffff" stroke-width="2" stroke-dasharray="10 9" opacity="0.5"/>
+  </g>
+  <g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+    <text x="96" y="238" font-size="34" letter-spacing="10" fill="#696969" font-weight="600">SEPATU &amp; SANDAL</text>
+    <text x="92" y="374" font-size="132" fill="#111111" font-weight="700" letter-spacing="-3">Langkah</text>
+    <text x="96" y="440" font-size="34" fill="#696969">Kulit asli. Dijahit tangan. Tahan lama.</text>
+  </g>
+  <g transform="translate(96 486)">
+    <rect width="196" height="60" rx="30" fill="#d32f2f"/>
+    <text x="98" y="39" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="24" font-weight="600" fill="#ffffff">Lihat katalog</text>
+  </g>
+  <g font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif">
+    <text x="96" y="588" font-size="24" fill="#696969">langkah.id  ·  Gratis ongkir  ·  COD  ·  Retur 30 hari</text>
+  </g>
+</svg>

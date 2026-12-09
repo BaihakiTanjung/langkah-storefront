@@ -1,0 +1,12 @@
+node_modules
+.nuxt
+.output
+.nitro
+.cache
+dist
+*.tsbuildinfo
+.nuxtrc
+.env
+.env.*
+*.log
+.DS_Store

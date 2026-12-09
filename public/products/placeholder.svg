@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Ilustrasi produk: placeholder">
+<defs>
+<linearGradient id="bgph" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f5f5f5"/></linearGradient>
+<radialGradient id="glph" cx="0.5" cy="0.44" r="0.6"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<filter id="shph" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="1200" height="900" fill="url(#bgph)"/>
+<ellipse cx="600" cy="376" rx="430" ry="255" fill="url(#glph)"/>
+<ellipse cx="600" cy="676" rx="322" ry="22" fill="#111111" opacity="0.17" filter="url(#shph)"/>
+<line x1="176" y1="668" x2="1024" y2="668" stroke="#e6e6e6" stroke-width="2"/>
+<!-- siluet netral: bentuk sepatu generik, tanpa merek, tanpa detail warna -->
+<g fill="#c9c3b8">
+<path d="M250 668 C218 658 222 622 266 616 L644 620 L848 628 C916 632 962 646 972 662 C978 680 944 690 900 690 L316 690 C272 690 248 682 250 668 Z"/>
+<path d="M256 616 C250 544 254 292 276 264 C298 240 330 238 358 248 C400 262 424 282 438 306 C458 330 486 340 514 338 C572 336 614 326 650 306 C712 278 790 256 862 400 C920 384 958 392 974 414 L980 616 Z"/>
+</g>
+<g fill="none" stroke="#b3ac9f" stroke-width="3" stroke-linecap="round">
+<path d="M258 618 L644 622 L848 630"/>
+<path d="M330 560 L660 566"/>
+<path d="M334 500 L652 506"/>
+</g>
+</svg>
