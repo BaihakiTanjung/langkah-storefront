@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Ilustrasi produk: Sandal Mule Heel Hitam">
+<defs>
+<linearGradient id="bgb534b3a2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f4f4"/></linearGradient>
+<radialGradient id="glb534b3a2" cx="0.5" cy="0.42" r="0.62"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<filter id="shb534b3a2" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="1200" height="900" fill="url(#bgb534b3a2)"/>
+<ellipse cx="600" cy="360" rx="440" ry="250" fill="url(#glb534b3a2)"/>
+<ellipse cx="610" cy="746" rx="330" ry="20" fill="#111111" opacity="0.15" filter="url(#shb534b3a2)"/>
+<line x1="150" y1="736" x2="1050" y2="736" stroke="#e8e8e8" stroke-width="2"/><path d="M208 656 L208 760 L300 760 L300 656 Z" fill="#262626"/><rect x="210" y="650" width="794" height="26" rx="10" fill="#262626"/><path d="M208 650 C208 628 232 614 260 612 L700 596 C760 594 800 616 810 650 Z" fill="hsl(220, 10%, 14%)"/><path d="M600 596 C660 592 720 604 760 630" stroke="#e8e6df" stroke-width="6" fill="none" opacity="0.6"/></svg>

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Ilustrasi produk: Sandal Flat Formal Wanita">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f4f4"/></linearGradient>
-<radialGradient id="gl" cx="0.5" cy="0.42" r="0.62"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
-<filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+<linearGradient id="bgaf9f49d3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f4f4"/></linearGradient>
+<radialGradient id="glaf9f49d3" cx="0.5" cy="0.42" r="0.62"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<filter id="shaf9f49d3" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
 </defs>
-<rect width="1200" height="900" fill="url(#bg)"/>
-<ellipse cx="600" cy="360" rx="440" ry="250" fill="url(#gl)"/>
-<ellipse cx="610" cy="746" rx="330" ry="20" fill="#111111" opacity="0.15" filter="url(#sh)"/>
+<rect width="1200" height="900" fill="url(#bgaf9f49d3)"/>
+<ellipse cx="600" cy="360" rx="440" ry="250" fill="url(#glaf9f49d3)"/>
+<ellipse cx="610" cy="746" rx="330" ry="20" fill="#111111" opacity="0.15" filter="url(#shaf9f49d3)"/>
 <line x1="150" y1="736" x2="1050" y2="736" stroke="#e8e8e8" stroke-width="2"/><rect x="190" y="660" width="820" height="44" rx="20" fill="#141414"/><path d="M196 660 C196 640 214 630 240 630 L960 630 C986 630 1004 640 1004 660 Z" fill="#c8a97e"/><path d="M330 606 C430 542 620 540 760 604" stroke="#262626" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M880 630 C900 570 938 558 968 580" stroke="#262626" stroke-width="10" fill="none" stroke-linecap="round"/></svg>

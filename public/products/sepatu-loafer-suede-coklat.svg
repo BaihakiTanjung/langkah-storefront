@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Ilustrasi produk: Sepatu Loafer Suede Coklat">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f4f4"/></linearGradient>
-<radialGradient id="gl" cx="0.5" cy="0.42" r="0.62"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
-<filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+<linearGradient id="bg9fe8fd67" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f4f4"/></linearGradient>
+<radialGradient id="gl9fe8fd67" cx="0.5" cy="0.42" r="0.62"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<filter id="sh9fe8fd67" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
 </defs>
-<rect width="1200" height="900" fill="url(#bg)"/>
-<ellipse cx="600" cy="360" rx="440" ry="250" fill="url(#gl)"/>
-<ellipse cx="610" cy="746" rx="330" ry="20" fill="#111111" opacity="0.15" filter="url(#sh)"/>
-<line x1="150" y1="736" x2="1050" y2="736" stroke="#e8e8e8" stroke-width="2"/><rect x="190" y="654" width="820" height="54" rx="18" fill="#141414"/><path d="M214 654 C214 592 250 558 306 554 L356 550 C392 504 466 478 552 468 C690 452 800 478 878 514 C940 542 972 602 982 648 L982 654 Z" fill="#6b4b2f"/><ellipse cx="392" cy="506" rx="74" ry="26" fill="#0b0b0b" opacity="0.5" transform="rotate(-14 392 506)"/><rect x="470" y="504" width="120" height="18" rx="9" fill="#0d0d0d" opacity="0.55"/><line x1="214" y1="650" x2="982" y2="650" stroke="#000000" stroke-width="3" opacity="0.25"/></svg>
+<rect width="1200" height="900" fill="url(#bg9fe8fd67)"/>
+<ellipse cx="600" cy="360" rx="440" ry="250" fill="url(#gl9fe8fd67)"/>
+<ellipse cx="610" cy="746" rx="330" ry="20" fill="#111111" opacity="0.15" filter="url(#sh9fe8fd67)"/>
+<line x1="150" y1="736" x2="1050" y2="736" stroke="#e8e8e8" stroke-width="2"/><rect x="190" y="654" width="820" height="54" rx="18" fill="#141414"/><path d="M214 654 C214 592 250 558 306 554 L356 550 C392 504 466 478 552 468 C690 452 800 478 878 514 C940 542 972 602 982 648 L982 654 Z" fill="hsl(38, 38%, 54%)"/><ellipse cx="392" cy="506" rx="74" ry="26" fill="#0b0b0b" opacity="0.5" transform="rotate(-14 392 506)"/><rect x="470" y="504" width="120" height="18" rx="9" fill="#0d0d0d" opacity="0.55"/><line x1="214" y1="650" x2="982" y2="650" stroke="#000000" stroke-width="3" opacity="0.25"/></svg>

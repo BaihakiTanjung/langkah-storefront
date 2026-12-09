@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Ilustrasi produk: Sandal Trail Strap Hitam">
+<defs>
+<linearGradient id="bg1944e9c9" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f4f4"/></linearGradient>
+<radialGradient id="gl1944e9c9" cx="0.5" cy="0.42" r="0.62"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+<filter id="sh1944e9c9" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect width="1200" height="900" fill="url(#bg1944e9c9)"/>
+<ellipse cx="600" cy="360" rx="440" ry="250" fill="url(#gl1944e9c9)"/>
+<ellipse cx="610" cy="746" rx="330" ry="20" fill="#111111" opacity="0.15" filter="url(#sh1944e9c9)"/>
+<line x1="150" y1="736" x2="1050" y2="736" stroke="#e8e8e8" stroke-width="2"/><path d="M208 652 L208 752 L302 752 L302 652 Z" fill="#262626"/><rect x="210" y="646" width="794" height="26" rx="10" fill="#262626"/><path d="M208 646 C208 634 222 626 242 626 L984 626 C1000 626 1006 634 1006 646 Z" fill="#c8a97e"/><path d="M300 546 C406 470 520 468 606 546" stroke="#262626" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M812 624 C838 562 900 546 952 576" stroke="#262626" stroke-width="12" fill="none" stroke-linecap="round"/></svg>
