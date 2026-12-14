@@ -84,7 +84,8 @@ const setPage = (n: number) =>
 
 // >1 filter atau page>1 = kombinasi tak terbatas; yang diindeks hanya /produk bersih.
 const filtered = computed(
-  () => ['size', 'color', 'brand', 'min_price', 'max_price'].some((k) => route.query[k]) || page.value > 1,
+  () =>
+    ['q', 'size', 'color', 'brand', 'min_price', 'max_price'].some((k) => route.query[k]) || page.value > 1,
 );
 
 useSeoMeta({

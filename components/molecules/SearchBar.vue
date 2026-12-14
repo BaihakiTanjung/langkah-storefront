@@ -27,7 +27,7 @@
 const props = withDefaults(defineProps<{ initial?: string }>(), { initial: '' });
 const router = useRouter();
 const route = useRoute();
-const q = ref(props.initial);
+const q = ref(props.initial || (route.query.q as string) || '');
 
 function submit() {
   // Kosong = parameter dihapus, bukan `?q=` — URL bersih = canonical bersih.
@@ -35,6 +35,9 @@ function submit() {
   if (q.value.trim()) query.q = q.value.trim();
   else delete query.q;
   delete query.page;
-  router.push({ path: route.path, query });
+  // Home tidak punya listing: `/?q=x` cuma memuat ulang beranda. Pencarian
+  // dikirim ke /produk, satu-satunya halaman yang membaca `q`.
+  const path = route.path === '/' ? '/produk' : route.path;
+  router.push({ path, query });
 }
 </script>
