@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Ilustrasi produk: Sandal Formal Pria Monk Coklat">
-<defs>
-<linearGradient id="bg80e9e592" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f4f4"/></linearGradient>
-<radialGradient id="gl80e9e592" cx="0.5" cy="0.42" r="0.62"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
-<filter id="sh80e9e592" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
-</defs>
-<rect width="1200" height="900" fill="url(#bg80e9e592)"/>
-<ellipse cx="600" cy="360" rx="440" ry="250" fill="url(#gl80e9e592)"/>
-<ellipse cx="610" cy="746" rx="330" ry="20" fill="#111111" opacity="0.15" filter="url(#sh80e9e592)"/>
-<line x1="150" y1="736" x2="1050" y2="736" stroke="#e8e8e8" stroke-width="2"/><rect x="190" y="654" width="820" height="54" rx="18" fill="#141414"/><path d="M214 654 C214 592 250 558 306 554 L356 550 C392 504 466 478 552 468 C690 452 800 478 878 514 C940 542 972 602 982 648 L982 654 Z" fill="hsl(30, 36%, 31%)"/><ellipse cx="392" cy="506" rx="74" ry="26" fill="#0b0b0b" opacity="0.5" transform="rotate(-14 392 506)"/><path d="M880 514 C940 542 972 602 982 648 L982 654 L880 654 Z" fill="#1c1c1c" opacity="0.95"/><line x1="214" y1="650" x2="982" y2="650" stroke="#000000" stroke-width="3" opacity="0.25"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Ilustrasi produk: Sandal Formal Pria Monk Coklat"><rect width="1200" height="900" fill="#fbfbfb"/><ellipse cx="610" cy="750" rx="330" ry="18" fill="#111" opacity="0.12"/><g transform=""><rect x="190" y="654" width="820" height="54" rx="18" fill="#141414"/><path d="M214 654 C214 592 250 558 306 554 L356 550 C392 504 466 478 552 468 C690 452 800 478 878 514 C940 542 972 602 982 648 L982 654 Z" fill="hsl(30, 36%, 31%)"/><ellipse cx="392" cy="506" rx="74" ry="26" fill="#0b0b0b" opacity="0.5" transform="rotate(-14 392 506)"/><path d="M880 514 C940 542 972 602 982 648 L982 654 L880 654 Z" fill="#1c1c1c" opacity="0.95"/><line x1="214" y1="650" x2="982" y2="650" stroke="#000000" stroke-width="3" opacity="0.25"/></g></svg>

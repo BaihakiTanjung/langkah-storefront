@@ -1,10 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Ilustrasi produk: Sandal Clog Classic Navy">
-<defs>
-<linearGradient id="bg5593ca73" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f4f4"/></linearGradient>
-<radialGradient id="gl5593ca73" cx="0.5" cy="0.42" r="0.62"><stop offset="0" stop-color="#ffffff" stop-opacity="1"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
-<filter id="sh5593ca73" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
-</defs>
-<rect width="1200" height="900" fill="url(#bg5593ca73)"/>
-<ellipse cx="600" cy="360" rx="440" ry="250" fill="url(#gl5593ca73)"/>
-<ellipse cx="610" cy="746" rx="330" ry="20" fill="#111111" opacity="0.15" filter="url(#sh5593ca73)"/>
-<line x1="150" y1="736" x2="1050" y2="736" stroke="#e8e8e8" stroke-width="2"/><rect x="190" y="660" width="820" height="46" rx="22" fill="#141414"/><path d="M214 660 C214 560 246 500 330 492 L820 492 C900 496 976 542 986 660 Z" fill="hsl(220, 40%, 22%)"/><path d="M340 508 C420 470 660 470 760 508 L760 540 C660 508 420 508 340 540 Z" fill="hsl(220, 40%, 22%)" opacity="0.55"/><circle cx="380" cy="560" r="9" fill="#0c0c0c" opacity="0.5"/><circle cx="470" cy="556" r="9" fill="#0c0c0c" opacity="0.5"/><circle cx="560" cy="552" r="9" fill="#0c0c0c" opacity="0.5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Ilustrasi produk: Sandal Clog Classic Navy"><rect width="1200" height="900" fill="#fbfbfb"/><ellipse cx="610" cy="750" rx="330" ry="18" fill="#111" opacity="0.12"/><g transform=""><rect x="190" y="660" width="820" height="46" rx="22" fill="#141414"/><path d="M214 660 C214 560 246 500 330 492 L820 492 C900 496 976 542 986 660 Z" fill="hsl(220, 40%, 22%)"/><path d="M340 508 C420 470 660 470 760 508 L760 540 C660 508 420 508 340 540 Z" fill="hsl(220, 40%, 22%)" opacity="0.55"/><circle cx="380" cy="560" r="9" fill="#0c0c0c" opacity="0.5"/><circle cx="470" cy="556" r="9" fill="#0c0c0c" opacity="0.5"/><circle cx="560" cy="552" r="9" fill="#0c0c0c" opacity="0.5"/></g></svg>
