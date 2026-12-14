@@ -28,9 +28,7 @@
         <NuxtLink :to="`/produk/${product.slug}`" class="text-inherit no-underline">{{ product.name }}</NuxtLink>
       </h3>
       <div class="mt-auto flex flex-wrap items-baseline gap-x-2">
-        <span class="whitespace-nowrap text-[14px] font-bold leading-5 tabular-nums text-text">
-          {{ formatRupiah(product.base_price) }}
-        </span>
+        <UiPrice :value="product.base_price" :compare-at="product.compare_at_price" size="sm" />
       </div>
     </div>
   </article>
@@ -46,10 +44,15 @@ const props = withDefaults(defineProps<{ product: Product; eager?: boolean }>(),
 const image = computed(() => productImage(props.product.slug, props.product.hero_image));
 const soldOut = computed(() => props.product.status !== 'active');
 
-// Hanya sinyal yang benar-benar ada di data. Tidak ada harga coret / badge
-// diskon: schema catalog belum punya `compare_at`, jadi menampilkannya = karangan.
+// Satu badge per kartu. Prioritas: Habis > diskon > Baru — dua badge di kartu
+// 6 kolom saling menutupi.
 const badge = computed(() => {
   if (soldOut.value) return { label: 'Habis', cls: 'bg-text text-white' };
+  const discount = props.product.compare_at_price;
+  if (discount && discount > props.product.base_price) {
+    const pct = Math.round((1 - props.product.base_price / discount) * 100);
+    return { label: `-${pct}%`, cls: 'bg-primary text-primary-contrast' };
+  }
   if (Date.now() - new Date(props.product.created_at).getTime() < 14 * 864e5)
     return { label: 'Baru', cls: 'border border-text bg-surface text-text' };
   return null;

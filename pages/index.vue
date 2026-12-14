@@ -72,10 +72,14 @@ useSeoMeta({
 // Banner copy per kategori (§3.6 tabel). Slug tak dikenal jatuh ke nama
 // kategorinya sendiri — tidak ada shelf yang hilang diam-diam.
 const COPY: Record<string, { eyebrow: string; headline: string; title: string }> = {
-  'sepatu-sneakers': { eyebrow: 'Sneakers', headline: 'Sepatu sneakers', title: 'Sneakers' },
-  sepatu: { eyebrow: 'Formal', headline: 'Sepatu & sandal formal', title: 'Formal' },
-  sandal: { eyebrow: 'Sandal', headline: 'Sandal kulit', title: 'Sandal' },
+  'sepatu-sneakers': { eyebrow: 'Sneakers', headline: 'Sneakers pilihan', title: 'Sneakers' },
+  'sepatu-running': { eyebrow: 'Running', headline: 'Untuk lari', title: 'Running' },
+  'sepatu-formal': { eyebrow: 'Formal', headline: 'Sepatu kantor', title: 'Formal & kantor' },
+  'sepatu-boots': { eyebrow: 'Boots', headline: 'Boots kulit', title: 'Boots' },
+  'sandal-kasual': { eyebrow: 'Kasual', headline: 'Sandal harian', title: 'Sandal kasual' },
   'sandal-formal': { eyebrow: 'Formal', headline: 'Sandal formal', title: 'Sandal formal' },
+  'sandal-outdoor': { eyebrow: 'Outdoor', headline: 'Sandal gunung', title: 'Sandal outdoor' },
+  perawatan: { eyebrow: 'Perawatan', headline: 'Rawat sepatumu', title: 'Perawatan' },
 };
 
 // Di atas fold: produk terbaru (banner + shelf "Terbaru") dan kategori (nav).

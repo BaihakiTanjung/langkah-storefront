@@ -3,7 +3,8 @@
 // base URL ditangkap sekali lalu dipakai sebagai closure.
 export function useSiteUrl() {
   const base = (useRuntimeConfig().public.siteUrl as string).replace(/\/$/, '');
-  // URL yang sudah absolut (foto Unsplash) diteruskan apa adanya — tanpa ini
-  // og:image & JSON-LD produk jadi "https://sitehttps://images.unsplash.com/…".
+  // URL absolut (CDN luar) diteruskan apa adanya — tanpa ini og:image &
+  // JSON-LD produk jadi "https://sitehttps://…". Ilustrasi produk sendiri
+  // relatif (/products/<slug>.svg), jadi jalur absolut hanya untuk CDN luar.
   return (path: string) => (/^https?:\/\//.test(path) ? path : `${base}${path.startsWith('/') ? path : `/${path}`}`);
 }

@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Gambar produk belum tersedia">
-  <rect width="1200" height="900" fill="#f3f1ed"/>
-  <rect x="1" y="1" width="1198" height="898" fill="none" stroke="#d5cfc4" stroke-width="2" stroke-dasharray="14 10"/>
-  <g transform="translate(600 430)" fill="none" stroke="#b0a79a" stroke-width="10" stroke-linecap="round">
+  <rect width="1200" height="900" fill="#f5f5f5"/>
+  <rect x="1" y="1" width="1198" height="898" fill="none" stroke="#d4d4d4" stroke-width="2" stroke-dasharray="14 10"/>
+  <g transform="translate(600 430)" fill="none" stroke="#a3a3a3" stroke-width="10" stroke-linecap="round">
     <rect x="-120" y="-96" width="240" height="176" rx="18"/>
     <circle cx="-46" cy="-30" r="26"/>
     <path d="M-120 60 L-24 -6 L56 60 Z"/>
     <path d="M40 -30 L120 -30"/>
   </g>
-  <text x="600" y="620" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="34" fill="#8c8375">Gambar belum tersedia</text>
+  <text x="600" y="620" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-size="34" fill="#696969">Gambar belum tersedia</text>
 </svg>

@@ -44,11 +44,13 @@ if (!env.value?.data) {
 }
 const p = computed(() => env.value!.data);
 
-const images = computed(() =>
-  p.value.images.length
-    ? p.value.images.map((i) => i.url)
-    : [productImage(p.value.slug, p.value.hero_image)],
-);
+// Galeri memakai foto dari DB hanya kalau URL-nya aset kita sendiri. Baris
+// lama di DB masih menyimpan foto Unsplash yang menampilkan kaki, dan seed
+// hanya menimpanya saat dijalankan ulang — jadi saring di sini juga.
+const images = computed(() => {
+  const own = p.value.images.map((i) => i.url).filter((u) => u.startsWith('/products/'));
+  return own.length ? own : [productImage(p.value.slug, p.value.hero_image)];
+});
 
 const { data: catEnv } = await useFetch<{ data: Category[] }>('/api/categories', {
   key: 'categories',

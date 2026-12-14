@@ -38,6 +38,7 @@ export interface Product {
   brand: string | null;
   category_id: string | null;
   base_price: number;
+  compare_at_price: number | null;
   currency: string;
   status: string;
   hero_image: string | null;
