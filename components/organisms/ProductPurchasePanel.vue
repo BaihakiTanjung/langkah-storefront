@@ -4,7 +4,7 @@
       <p class="text-[12px] uppercase leading-4 tracking-[0.06em] text-muted">{{ product.brand ?? 'Langkah' }}</p>
       <h1 class="mt-1 text-[22px] font-bold leading-7 tracking-[-0.02em] text-text">{{ product.name }}</h1>
       <div class="mt-2 flex items-center gap-3">
-        <UiPrice :value="price" :compare-at="product.compare_at_price" />
+        <UiPrice :value="price" :compare-at="null" />
         <UiBadge :color="stock > 0 ? 'success' : 'error'">
           {{ stock > 0 ? `Stok ${stock}` : 'Stok habis' }}
         </UiBadge>
