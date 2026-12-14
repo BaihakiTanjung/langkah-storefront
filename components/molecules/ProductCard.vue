@@ -23,6 +23,9 @@
       >{{ badge.label }}</span>
     </NuxtLink>
     <div class="flex flex-1 flex-col gap-1 pt-3">
+      <!-- Brand = satu baris di atas nama, supaya "setiap produk punya brand"
+           bisa diverifikasi tanpa buka halaman detail. -->
+      <p class="text-[11px] uppercase tracking-[0.06em] text-muted">{{ product.brand }}</p>
       <!-- min-h 2 baris: nama 1 baris tidak boleh bikin kartu tetangga lebih pendek. -->
       <h3 class="line-clamp-2 min-h-[36px] text-[13px] font-normal leading-[18px] text-text">
         <NuxtLink :to="`/produk/${product.slug}`" class="text-inherit no-underline">{{ product.name }}</NuxtLink>

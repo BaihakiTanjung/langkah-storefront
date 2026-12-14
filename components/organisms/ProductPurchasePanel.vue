@@ -1,7 +1,14 @@
 <template>
   <div class="flex flex-col gap-5">
     <div>
-      <p class="text-[12px] uppercase leading-4 tracking-[0.06em] text-muted">{{ product.brand ?? 'Langkah' }}</p>
+      <!-- Brand wajib ada di skema, jadi ini selalu terisi; fallback hanya jaring
+           pengaman untuk data pra-migrasi. -->
+      <NuxtLink
+        v-if="product.brand"
+        :to="`/produk?brand=${encodeURIComponent(product.brand)}`"
+        class="inline-block text-[12px] uppercase leading-4 tracking-[0.06em] text-muted transition-colors hover:text-text hover:underline"
+      >{{ product.brand }}</NuxtLink>
+      <p v-else class="text-[12px] uppercase leading-4 tracking-[0.06em] text-muted">Langkah</p>
       <h1 class="mt-1 text-[22px] font-bold leading-7 tracking-[-0.02em] text-text">{{ product.name }}</h1>
       <div class="mt-2 flex items-center gap-3">
         <UiPrice :value="price" :compare-at="product.compare_at_price" />
