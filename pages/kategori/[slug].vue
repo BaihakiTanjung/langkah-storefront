@@ -70,7 +70,14 @@ const page = computed(() => Number(route.query.page) || 1);
 const { data, pending } = await useFetch<Page<Product>>('/api/products', {
   query: computed(() => ({ ...route.query, category: slug.value, per_page: 12 })),
 });
-const { data: facetEnv } = await useFetch<{ data: Facets }>('/api/filters', { key: 'facets' });
+// Facet kontekstual: kategori (dari path) + brand aktif. Tanpa ini sidebar
+// menampilkan brand yang tidak punya produk di kategori ini.
+const { data: facetEnv } = await useFetch<{ data: Facets }>('/api/filters', {
+  query: computed(() => ({
+    category: slug.value,
+    brand: (route.query.brand as string) || undefined,
+  })),
+});
 
 const products = computed(() => data.value?.data ?? []);
 const meta = computed(() => data.value?.meta ?? null);

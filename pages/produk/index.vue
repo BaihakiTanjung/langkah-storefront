@@ -51,7 +51,13 @@ const page = computed(() => Number(route.query.page) || 1);
 const { data, pending } = await useFetch<Page<Product>>('/api/products', {
   query: computed(() => ({ ...route.query, per_page: 12 })),
 });
-const { data: facetEnv } = await useFetch<{ data: Facets }>('/api/filters', { key: 'facets' });
+// Facet kontekstual bila kategori dipilih lewat query (mis. dari nav).
+const { data: facetEnv } = await useFetch<{ data: Facets }>('/api/filters', {
+  query: computed(() => ({
+    category: (route.query.category as string) || undefined,
+    brand: (route.query.brand as string) || undefined,
+  })),
+});
 const { data: catEnv } = await useFetch<{ data: Category[] }>('/api/categories', {
   key: 'categories',
 });
